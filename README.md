@@ -11,3 +11,5 @@ Benefits include the "Standard Savings Account" plus access to "GCash transfer".
 
 The UpSave account offers the highest interest rate of 4.0%.
 Benefits include the "Standard Savings Account" plus "with Insurance".
+
+<img width="1021" height="625" alt="image" src="https://github.com/user-attachments/assets/7bdb2f94-a974-4ed0-83e4-6128fe9beeca" />
