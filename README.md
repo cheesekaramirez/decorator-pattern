@@ -12,4 +12,19 @@ Benefits include the "Standard Savings Account" plus access to "GCash transfer".
 The UpSave account offers the highest interest rate of 4.0%.
 Benefits include the "Standard Savings Account" plus "with Insurance".
 
-<img width="1021" height="625" alt="image" src="https://github.com/user-attachments/assets/7bdb2f94-a974-4ed0-83e4-6128fe9beeca" />
+
+Description of the following methods
+
+showAccountType() - Either returns "Savings Account", "GSave" or "UpSave"
+getInterestRate() - Either returns 1% for Savings Account; 2.5% for GSave; 4.0% UpSave
+getBalance() - Returns the balance of the account set.
+showBenefits() - Either returns "Standard Savings Account" for Savings Account;
+benefits offered by savings account + "GSave Transfer";
+benefits offered by savings account + "With Insurance";
+computeBalanceWithInterest() - returns new balance by computing the balance plus the interest depending on the interest rate.
+showInfo() - Returns details of account number, account name, and balance.
+
+BankAcountDecorator must be an interface.
+
+
+![Decorator Pattern UML](decorator-pattern-uml.png)
