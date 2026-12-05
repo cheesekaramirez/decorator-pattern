@@ -48,6 +48,6 @@ public class UpSave implements BankAccountDecorator{
     @Override
     public String showInfo() {
        return "Account Number: "+decoratedBankAcc.getAccountNumber()+"\n"+
-                "Account Name: "+decoratedBankAcc.getAccountName()+"\n";
+                "Account Name: "+decoratedBankAcc.getAccountName();
     }
 }

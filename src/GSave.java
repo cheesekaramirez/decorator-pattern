@@ -4,7 +4,6 @@ public class GSave implements BankAccountDecorator{
         setBankAccount(decoratedBankAcc);
     }
     
-
     @Override
     public int getAccountNumber() {
         return decoratedBankAcc.getAccountNumber();
@@ -14,8 +13,6 @@ public class GSave implements BankAccountDecorator{
     public String getAccountName() {
         return decoratedBankAcc.getAccountName();
     }
-
-
 
     @Override
     public void setBankAccount(BankAccount decoratedBankAcc) {
@@ -50,6 +47,6 @@ public class GSave implements BankAccountDecorator{
     @Override
     public String showInfo() {
         return "Account Number: "+decoratedBankAcc.getAccountNumber()+"\n"+
-                "Account Name: "+decoratedBankAcc.getAccountName()+"\n";
+                "Account Name: "+decoratedBankAcc.getAccountName();
     }
 }
