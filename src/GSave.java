@@ -1,5 +1,4 @@
 public class GSave extends BankAccountDecorator{
-    private BankAccount bankAcc;
     public GSave(BankAccount decoratedBankAcc){
         super(decoratedBankAcc);
     }
@@ -11,25 +10,26 @@ public class GSave extends BankAccountDecorator{
 
     @Override
     public double getInterestRate() {
-        return 2.5;
+        return 0.025;
     }
 
     @Override
     public double getBalance() {
-       return 0;
+       return decoratedBankAcc.getBalance();
     }
 
     @Override
-    public double showBenefits() {
-        return 0.0;
+    public String showBenefits() {
+        return "Standard Savings Account + access to GCash Transfer";
     }
 
     @Override
     public double computeBalanceWithInterest() {
-        return 0;
+        return decoratedBankAcc.computeBalanceWithInterest();
     }
 
     @Override
     public String showInfo() {
-       return "w";
+       return decoratedBankAcc.showInfo();
+    }
 }

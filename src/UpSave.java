@@ -1,5 +1,4 @@
 public class UpSave extends BankAccountDecorator{
-    private BankAccount bankAcc;
     public UpSave(BankAccount decoratedBankAcc){
         super(decoratedBankAcc);
     }
@@ -11,25 +10,26 @@ public class UpSave extends BankAccountDecorator{
 
     @Override
     public double getInterestRate() {
-        return 4.0;
+        return 0.04;
     }
 
     @Override
     public double getBalance() {
-       return 0;
+       return decoratedBankAcc.getBalance();
     }
 
     @Override
-    public double showBenefits() {
-        return 0.0;
+    public String showBenefits() {
+        return "Standard Savings Account + with Insurance";
     }
 
     @Override
     public double computeBalanceWithInterest() {
-        return 0;
+        return decoratedBankAcc.computeBalanceWithInterest();
     }
 
     @Override
     public String showInfo() {
-       return "w";
+       return decoratedBankAcc.showInfo();
+    }
 }
