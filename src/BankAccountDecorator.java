@@ -1,4 +1,4 @@
 
 public interface BankAccountDecorator {
-    private void setBankAccount();
+    public void setBankAccount();
 }
