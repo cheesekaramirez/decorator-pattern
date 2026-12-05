@@ -1,6 +1,25 @@
-public class GSave extends BankAccountDecorator{
+public class GSave implements BankAccountDecorator{
+    private BankAccount decoratedBankAcc;
     public GSave(BankAccount decoratedBankAcc){
-        super(decoratedBankAcc);
+        setBankAccount(decoratedBankAcc);
+    }
+    
+
+    @Override
+    public int getAccountNumber() {
+        return decoratedBankAcc.getAccountNumber();
+    }
+
+    @Override
+    public String getAccountName() {
+        return decoratedBankAcc.getAccountName();
+    }
+
+
+
+    @Override
+    public void setBankAccount(BankAccount decoratedBankAcc) {
+        this.decoratedBankAcc = decoratedBankAcc;
     }
 
     @Override
