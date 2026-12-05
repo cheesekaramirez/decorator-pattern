@@ -25,11 +25,12 @@ public class GSave extends BankAccountDecorator{
 
     @Override
     public double computeBalanceWithInterest() {
-        return decoratedBankAcc.computeBalanceWithInterest();
+        return getBalance()*(1+getInterestRate());
     }
 
     @Override
     public String showInfo() {
-       return decoratedBankAcc.showInfo();
+        return "Account Number: "+decoratedBankAcc.getAccountNumber()+"\n"+
+                "Account Name: "+decoratedBankAcc.getAccountName()+"\n";
     }
 }

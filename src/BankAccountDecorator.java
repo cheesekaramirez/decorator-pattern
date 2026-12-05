@@ -7,4 +7,18 @@ public abstract class BankAccountDecorator implements BankAccount{
     private void setBankAccount(BankAccount decoratedBankAcc){
         this.decoratedBankAcc = decoratedBankAcc;
     }
+
+    
+
+    @Override
+    public int getAccountNumber() {
+        return decoratedBankAcc.getAccountNumber();
+    }
+
+    @Override
+    public String getAccountName() {
+        return decoratedBankAcc.getAccountName();
+    }
+
+    
 }

@@ -10,12 +10,20 @@ public class SavingsAccount implements BankAccount{
     public void setAccountName(String accountName) {
         this.accountName = accountName;
     }
-
     
     public void setBalance(double balance) {
         this.balance = balance;
     }
 
+    @Override
+    public int getAccountNumber() {
+        return accountNumber;
+    }
+
+    @Override 
+    public String getAccountName() {
+        return accountName;
+    }
 
     @Override
     public String showAccountType() {
@@ -39,20 +47,12 @@ public class SavingsAccount implements BankAccount{
 
     @Override
     public double computeBalanceWithInterest() {
-        double simpleInterest = balance*(1+getInterestRate());
-        return balance+simpleInterest;
+        return balance*(1+getInterestRate());
     }
 
     @Override
     public String showInfo() {
         return "Account Number: "+accountNumber+"\n"+
-                "Account Name: "+accountName+"\n"+
-                "Account Type: "+showAccountType()+"\n"+
-                "Interest Rate: "+getInterestRate()+"\n"+
-                "Balance: "+getBalance()+"\n"+
-                "Balance After a Year: "+computeBalanceWithInterest()+"\n"+
-                "Benefits: "+showBenefits()+"\n";
+                "Account Name: "+accountName+"\n";
     }
-
-    
 }
