@@ -1,4 +1,10 @@
+public abstract class BankAccountDecorator implements BankAccount{
+    protected BankAccount decoratedBankAcc;
+    public BankAccountDecorator(BankAccount decoratedBankAcc){
+        setBankAccount(decoratedBankAcc);
+    }
 
-public interface BankAccountDecorator {
-    public void setBankAccount();
+    private void setBankAccount(BankAccount decoratedBankAcc){
+        this.decoratedBankAcc = decoratedBankAcc;
+    }
 }
